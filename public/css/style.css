@@ -9,18 +9,18 @@
 }
 
 :root {
-    --primary: #7655d9;
-    --primary-dark: #6242c2;
-    --primary-light: #f1edfb;
+    --primary: #7a4a2e;
+    --primary-dark: #5f3a23;
+    --primary-light: #f4ebe3;
 
-    --text: #292638;
-    --secondary: #777486;
+    --text: #2a211b;
+    --secondary: #7d6e63;
 
     --background: #ffffff;
-    --surface: #faf9fc;
-    --border: #eae8ef;
+    --surface: #faf7f4;
+    --border: #ece4dc;
 
-    --dark: #292638;
+    --dark: #2a211b;
 }
 
 html {
@@ -285,7 +285,7 @@ button {
 }
 
 .note-divider {
-    color: #c9c6d0;
+    color: #d3c8bd;
 }
 
 
@@ -309,7 +309,7 @@ button {
 
     margin-bottom: 13px;
 
-    color: #85818f;
+    color: #8f8176;
 
     font-size: 10px;
     font-weight: 700;
@@ -334,7 +334,7 @@ button {
     border: 1px solid var(--border);
     border-radius: 5px;
 
-    box-shadow: 0 15px 45px rgba(40, 30, 70, 0.08);
+    box-shadow: 0 15px 45px rgba(60, 38, 22, 0.08);
 
     position: relative;
 }
@@ -431,11 +431,11 @@ button {
 .resume-skills span {
     padding: 5px 9px;
 
-    background: #faf9fc;
+    background: #faf7f4;
     border: 1px solid var(--border);
     border-radius: 4px;
 
-    color: #62577f;
+    color: #6b5646;
     font-size: 9px;
 }
 
@@ -486,7 +486,7 @@ button {
 
 .templates-section {
     padding: 90px 0;
-    background: #faf9fc;
+    background: #faf7f4;
 }
 
 .template-grid {
@@ -508,8 +508,8 @@ button {
 }
 
 .template-card:hover {
-    border-color: #d8cbed;
-    box-shadow: 0 10px 30px rgba(40, 30, 70, 0.07);
+    border-color: #dcc7b4;
+    box-shadow: 0 10px 30px rgba(60, 38, 22, 0.07);
 }
 
 .template-image {
@@ -522,7 +522,7 @@ button {
     position: relative;
     overflow: hidden;
 
-    background: #f3f1f7;
+    background: #f5f0eb;
 }
 
 .mini-cv {
@@ -554,7 +554,7 @@ button {
     width: 35px;
     height: 35px;
 
-    background: #e9ddff;
+    background: #ecd9c8;
     border-radius: 50%;
 }
 
@@ -562,7 +562,7 @@ button {
     width: 75px;
     height: 8px;
 
-    background: #29233b;
+    background: #2a211b;
     border-radius: 2px;
 
     margin-bottom: 6px;
@@ -572,7 +572,7 @@ button {
     width: 55px;
     height: 4px;
 
-    background: #bdb5ca;
+    background: #c9bbad;
     border-radius: 2px;
 }
 
@@ -597,7 +597,7 @@ button {
     width: 100%;
     height: 4px;
 
-    background: #e8e5ed;
+    background: #eee7df;
     border-radius: 3px;
 
     margin-bottom: 5px;
@@ -677,7 +677,7 @@ button {
 
     padding: 23px 15px;
 
-    background: #27233c;
+    background: #2a211b;
 }
 
 .professional-name {
@@ -693,7 +693,7 @@ button {
     width: 60px;
     height: 4px;
 
-    background: #c5b9e3;
+    background: #d9c3ae;
 }
 
 .professional-content {
@@ -705,7 +705,7 @@ button {
     width: 36%;
     padding: 10px;
 
-    background: #f0eafa;
+    background: #f4ebe3;
 }
 
 .professional-main {
@@ -714,7 +714,7 @@ button {
 }
 
 .mini-professional .mini-heading {
-    color: #51406c;
+    color: #5f3a23;
 }
 
 
@@ -734,7 +734,7 @@ button {
     width: 110px;
     height: 11px;
 
-    background: #27233c;
+    background: #2a211b;
 
     margin-bottom: 8px;
 }
@@ -756,7 +756,7 @@ button {
 
     padding: 12px 20px;
 
-    border: 1px solid #dcd4ed;
+    border: 1px solid #e0d0c1;
     border-radius: 7px;
 
     color: var(--primary);
@@ -769,7 +769,7 @@ button {
 
 .btn-outline:hover {
     background: var(--primary-light);
-    border-color: #c9b8e9;
+    border-color: #d3bba3;
 }
 
 
@@ -800,7 +800,7 @@ button {
 }
 
 .feature-card:hover {
-    border-color: #d4c5ee;
+    border-color: #dbc7b4;
 }
 
 .feature-icon {
@@ -841,7 +841,7 @@ button {
 
 .about-section {
     padding: 90px 0;
-    background: #faf9fc;
+    background: #faf7f4;
 }
 
 .about-container {
@@ -881,7 +881,7 @@ button {
     position: relative;
     overflow: hidden;
 
-    background: #f0ecf8;
+    background: #f4ece4;
     border-radius: 9px;
 }
 
@@ -889,7 +889,7 @@ button {
     position: absolute;
     border-radius: 50%;
 
-    background: rgba(118, 85, 217, 0.09);
+    background: rgba(122, 74, 46, 0.09);
 }
 
 .circle-one {
@@ -938,7 +938,7 @@ button {
 .footer {
     padding: 45px 0 22px;
 
-    background: #292638;
+    background: #2a211b;
     color: #ffffff;
 }
 
@@ -948,7 +948,7 @@ button {
 }
 
 .footer-container > p {
-    color: #c0bdca;
+    color: #cbbfb4;
     font-size: 12px;
 
     margin-top: 13px;
@@ -960,12 +960,12 @@ button {
     align-items: center;
     gap: 15px;
 
-    border-top: 1px solid #454152;
+    border-top: 1px solid #4a3d33;
 
     margin-top: 30px;
     padding-top: 19px;
 
-    color: #c0bdca;
+    color: #cbbfb4;
     font-size: 11px;
 }
 

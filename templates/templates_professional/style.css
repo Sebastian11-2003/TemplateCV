@@ -1,4 +1,3 @@
-
 /* ================= RESET ================= */
 
 * {
@@ -9,8 +8,8 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    background: #f0f2f5;
-    color: #333;
+    background: #f6f2ee;
+    color: #3a2e26;
 }
 
 /* ================= EDITOR NAVBAR ================= */
@@ -23,7 +22,7 @@ body {
     align-items: center;
     justify-content: space-between;
     background: #ffffff;
-    border-bottom: 1px solid #e8e8ed;
+    border-bottom: 1px solid #ece4dc;
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -44,7 +43,7 @@ body {
     align-items: center;
     gap: 10px;
     text-decoration: none;
-    color: #252238;
+    color: #2a211b;
     font-size: 19px;
     font-weight: 700;
 }
@@ -55,18 +54,18 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    background: #7655d9;
+    background: #7a4a2e;
     color: white;
     border-radius: 9px;
     font-size: 12px;
 }
 
 .navbar-divider {
-    color: #d0ced8;
+    color: #d9cdc2;
 }
 
 .page-label {
-    color: #777386;
+    color: #8a7a6e;
     font-size: 14px;
 }
 
@@ -76,8 +75,8 @@ body {
 
 .guest-status {
     font-size: 12px;
-    color: #25865b;
-    background: #eaf8f0;
+    color: #7a4a2e;
+    background: #f4ebe3;
     padding: 7px 12px;
     border-radius: 20px;
     margin-right: 8px;
@@ -94,21 +93,21 @@ body {
 }
 
 .login-btn {
-    color: #7655d9;
-    border: 1px solid #7655d9;
+    color: #7a4a2e;
+    border: 1px solid #7a4a2e;
 }
 
 .login-btn:hover {
-    background: #f5f1ff;
+    background: #f4ebe3;
 }
 
 .register-btn {
     color: #ffffff;
-    background: #7655d9;
+    background: #7a4a2e;
 }
 
 .register-btn:hover {
-    background: #6341c5;
+    background: #5f3a23;
 }
 
 @media (max-width: 600px) {
@@ -153,7 +152,7 @@ body {
     background: white;
     padding: 25px;
     border-radius: 12px;
-    box-shadow: 0 4px 18px rgba(0, 0, 0, .07);
+    box-shadow: 0 4px 18px rgba(60, 38, 22, .07);
 }
 
 .editor-container h2 {
@@ -162,7 +161,7 @@ body {
 }
 
 .editor-container > p {
-    color: #777;
+    color: #7d6e63;
     font-size: 13px;
     margin-bottom: 25px;
 }
@@ -177,8 +176,8 @@ body {
     font-size: 15px;
     margin-top: 15px;
     padding-bottom: 8px;
-    border-bottom: 1px solid #eee;
-    color: #173a54;
+    border-bottom: 1px solid #ece4dc;
+    color: #5a3825;
 }
 
 .form-group {
@@ -196,7 +195,7 @@ body {
 .form-group textarea {
     width: 100%;
     padding: 11px;
-    border: 1px solid #ddd;
+    border: 1px solid #e3d9cf;
     border-radius: 6px;
     outline: none;
     font-size: 13px;
@@ -205,8 +204,8 @@ body {
 
 .form-group input:focus,
 .form-group textarea:focus {
-    border-color: #173a54;
-    box-shadow: 0 0 0 2px rgba(23, 58, 84, .08);
+    border-color: #5a3825;
+    box-shadow: 0 0 0 2px rgba(90, 56, 37, .1);
 }
 
 .form-group textarea {
@@ -216,7 +215,7 @@ body {
 }
 
 .form-group small {
-    color: #888;
+    color: #8f8176;
     font-size: 11px;
     line-height: 1.5;
 }
@@ -225,7 +224,7 @@ body {
     margin-top: 15px;
     padding: 14px;
     border: none;
-    background: #173a54;
+    background: #5a3825;
     color: white;
     font-size: 14px;
     font-weight: 600;
@@ -235,7 +234,7 @@ body {
 }
 
 #downloadButton:hover {
-    background: #245675;
+    background: #7a4a2e;
 }
 
 #downloadButton:disabled {
@@ -262,7 +261,7 @@ body {
 
 .preview-heading p {
     font-size: 13px;
-    color: #777;
+    color: #7d6e63;
 }
 
 /* ================= CV A4 ================= */
@@ -286,12 +285,12 @@ body {
     gap: 0;
 
     background: #ffffff;
-    color: #292929;
+    color: #2a211b;
 
     box-sizing: border-box;
     overflow: hidden;
     position: relative;
-    box-shadow: 0 5px 25px rgba(0, 0, 0, .12);
+    box-shadow: 0 5px 25px rgba(60, 38, 22, .12);
 }
 
 /* ================= SIDEBAR ================= */
@@ -301,7 +300,7 @@ body {
     min-width: 0;
     height: 1122px;
 
-    background: #173a54;
+    background: #5a3825;
     color: white;
 
     padding: 48px 30px 35px;
@@ -358,7 +357,7 @@ body {
     min-width: 30px;
 
     background: white;
-    color: #173a54;
+    color: #5a3825;
 
     border-radius: 50%;
 
@@ -459,14 +458,14 @@ body {
     font-weight: 800;
     text-transform: uppercase;
     overflow-wrap: anywhere;
-    color: #303030;
+    color: #2a211b;
 }
 
 .cv-header p {
     margin-top: 15px;
     font-size: 21px;
     letter-spacing: 2px;
-    color: #333;
+    color: #4a3d33;
 }
 
 /* JUDUL SECTION UTAMA */
@@ -493,7 +492,7 @@ body {
     min-width: 30px;
 
     border-radius: 50%;
-    background: #173a54;
+    background: #5a3825;
     color: white;
 
     display: inline-flex;
@@ -515,7 +514,7 @@ body {
 /* ================= EXPERIENCE TIMELINE ================= */
 
 .timeline {
-    border-left: 2px solid #7892a5;
+    border-left: 2px solid #b79a82;
     margin-left: 13px;
     padding-left: 18px;
 }
@@ -535,7 +534,7 @@ body {
     width: 10px;
     height: 10px;
 
-    background: #173a54;
+    background: #5a3825;
     border-radius: 50%;
 }
 
@@ -560,7 +559,7 @@ body {
 
 .experience-item .date {
     font-size: 10px;
-    color: #777;
+    color: #8a7a6e;
     white-space: nowrap;
     padding-top: 3px;
 }
@@ -593,7 +592,7 @@ body {
 
 .reference-item > p {
     font-size: 11px;
-    color: #666;
+    color: #75665b;
     margin-bottom: 12px;
 }
 

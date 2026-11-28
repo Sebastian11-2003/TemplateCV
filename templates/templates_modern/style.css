@@ -1,4 +1,3 @@
-
 /* ========================================
    1. RESET & GLOBAL
 ======================================== */
@@ -10,14 +9,14 @@
 }
 
 :root {
-    --primary: #8b5cf6;
-    --primary-dark: #7541db;
-    --primary-light: #f3edff;
-    --dark: #252334;
-    --text: #343241;
-    --muted: #858394;
-    --border: #e9e7ef;
-    --background: #f6f5fa;
+    --primary: #7a4a2e;
+    --primary-dark: #5f3a23;
+    --primary-light: #f4ebe3;
+    --dark: #2a211b;
+    --text: #3a2e26;
+    --muted: #8a7a6e;
+    --border: #ece4dc;
+    --background: #f8f5f2;
     --white: #ffffff;
 }
 
@@ -37,7 +36,7 @@ body {
     align-items: center;
     justify-content: space-between;
     background: #ffffff;
-    border-bottom: 1px solid #e8e8ed;
+    border-bottom: 1px solid #ece4dc;
     position: sticky;
     top: 0;
     z-index: 1000;
@@ -58,7 +57,7 @@ body {
     align-items: center;
     gap: 10px;
     text-decoration: none;
-    color: #252238;
+    color: #2a211b;
     font-size: 19px;
     font-weight: 700;
 }
@@ -69,18 +68,18 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    background: #7655d9;
+    background: #7a4a2e;
     color: white;
     border-radius: 9px;
     font-size: 12px;
 }
 
 .navbar-divider {
-    color: #d0ced8;
+    color: #d9cdc2;
 }
 
 .page-label {
-    color: #777386;
+    color: #8a7a6e;
     font-size: 14px;
 }
 
@@ -90,8 +89,8 @@ body {
 
 .guest-status {
     font-size: 12px;
-    color: #25865b;
-    background: #eaf8f0;
+    color: #7a4a2e;
+    background: #f4ebe3;
     padding: 7px 12px;
     border-radius: 20px;
     margin-right: 8px;
@@ -108,21 +107,21 @@ body {
 }
 
 .login-btn {
-    color: #7655d9;
-    border: 1px solid #7655d9;
+    color: #7a4a2e;
+    border: 1px solid #7a4a2e;
 }
 
 .login-btn:hover {
-    background: #f5f1ff;
+    background: #f4ebe3;
 }
 
 .register-btn {
     color: #ffffff;
-    background: #7655d9;
+    background: #7a4a2e;
 }
 
 .register-btn:hover {
-    background: #6341c5;
+    background: #5f3a23;
 }
 
 @media (max-width: 600px) {
@@ -179,7 +178,7 @@ textarea {
     padding: 28px;
     border-radius: 18px;
     border: 1px solid var(--border);
-    box-shadow: 0 8px 30px rgba(40, 30, 70, 0.05);
+    box-shadow: 0 8px 30px rgba(60, 38, 22, 0.05);
 }
 
 .editor-container h2 {
@@ -216,7 +215,7 @@ textarea {
 #cvForm label {
     font-size: 13px;
     font-weight: 600;
-    color: #555264;
+    color: #5e5047;
     margin-bottom: -8px;
 }
 
@@ -227,7 +226,7 @@ textarea {
     border: 1px solid var(--border);
     border-radius: 9px;
     outline: none;
-    background: #fcfbfe;
+    background: #fdfaf7;
     color: var(--text);
     font-size: 13px;
     transition: all 0.2s ease;
@@ -237,12 +236,12 @@ textarea {
 #cvForm textarea:focus {
     border-color: var(--primary);
     background: var(--white);
-    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.10);
+    box-shadow: 0 0 0 3px rgba(122, 74, 46, 0.12);
 }
 
 #cvForm input::placeholder,
 #cvForm textarea::placeholder {
-    color: #aaa7b6;
+    color: #b5a79b;
 }
 
 #cvForm textarea {
@@ -254,9 +253,9 @@ textarea {
 #cvForm input[type="file"] {
     cursor: pointer;
     background: var(--primary-light);
-    border: 1px dashed #b9a1f5;
+    border: 1px dashed #d3b79c;
     padding: 12px;
-    color: #7150ba;
+    color: #7a4a2e;
 }
 
 #cvForm input[type="file"]::file-selector-button {
@@ -280,18 +279,18 @@ textarea {
     margin-top: 12px;
     border: none;
     border-radius: 10px;
-    background: linear-gradient(135deg, #9b70fa, #7545d8);
+    background: linear-gradient(135deg, #9a6641, #6a4129);
     color: white;
     font-size: 14px;
     font-weight: 600;
     cursor: pointer;
-    box-shadow: 0 5px 15px rgba(139, 92, 246, 0.2);
+    box-shadow: 0 5px 15px rgba(122, 74, 46, 0.2);
     transition: all 0.25s ease;
 }
 
 #downloadButton:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 20px rgba(139, 92, 246, 0.3);
+    box-shadow: 0 8px 20px rgba(122, 74, 46, 0.3);
 }
 
 #downloadButton:active {
@@ -335,7 +334,7 @@ textarea {
     margin: 0 auto;
     background: #ffffff;
     overflow: hidden;
-    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 10px 35px rgba(60, 38, 22, 0.12);
     font-family: 'Roboto Condensed', sans-serif;
     color: var(--text);
 }
@@ -346,7 +345,7 @@ textarea {
 
 .header {
     min-height: 205px;
-    background: linear-gradient(125deg, #292638, #403552);
+    background: linear-gradient(125deg, #3b2a1f, #5a4030);
     color: white;
     padding: 40px 45px;
     display: flex;
@@ -381,7 +380,7 @@ textarea {
 
     flex-shrink: 0;
     position: relative;
-    background: #e5e7eb;
+    background: #eadfd5;
 }
 
 .profile-wrapper img {
@@ -419,7 +418,7 @@ textarea {
 .header-info p {
     margin-top: 10px;
     font-size: 14px;
-    color: #c9b8f4;
+    color: #e3c9ae;
     font-weight: 500;
     letter-spacing: 2px;
     text-transform: uppercase;
@@ -452,7 +451,7 @@ textarea {
 .experience-section h2 {
     font-size: 15px;
     font-weight: 700;
-    color: #393348;
+    color: #3a2e26;
     letter-spacing: 1.2px;
     padding-bottom: 10px;
     margin-bottom: 15px;
@@ -462,7 +461,7 @@ textarea {
 .section-column p {
     font-size: 12px;
     line-height: 1.8;
-    color: #666273;
+    color: #75665b;
     text-align: justify;
     overflow-wrap: anywhere;
 }
@@ -473,7 +472,7 @@ textarea {
 
 .content hr {
     border: none;
-    border-top: 1px solid #eae7f0;
+    border-top: 1px solid #ece4dc;
     margin: 25px 0;
 }
 
@@ -492,7 +491,7 @@ textarea {
 .experience-section h3,
 .experience-item h3 {
     font-size: 13px;
-    color: #373244;
+    color: #3a2e26;
     font-weight: 700;
     margin-bottom: 5px;
 }
@@ -508,7 +507,7 @@ textarea {
 .experience-section p,
 .experience-item p {
     font-size: 11px;
-    color: #666273;
+    color: #75665b;
     line-height: 1.7;
     margin-bottom: 5px;
 }
@@ -525,7 +524,7 @@ textarea {
 .experience-item ul li {
     font-size: 11px;
     line-height: 1.7;
-    color: #666273;
+    color: #75665b;
     margin-bottom: 4px;
 }
 
@@ -549,7 +548,7 @@ textarea {
 
 .bottom-section h3 {
     font-size: 12px;
-    color: #373244;
+    color: #3a2e26;
     font-weight: 700;
     margin-bottom: 5px;
 }
@@ -563,7 +562,7 @@ textarea {
 
 .bottom-section p {
     font-size: 11px;
-    color: #666273;
+    color: #75665b;
     line-height: 1.7;
 }
 
